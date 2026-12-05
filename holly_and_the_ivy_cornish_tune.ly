@@ -1,5 +1,4 @@
 \version "2.24.4"
-% automatically converted by musicxml2ly from /home/chris/Downloads/87 The Holly and the Ivy 2023-10.mxl
 
 %% additional definitions required by the score:
 \language "english"
@@ -21,7 +20,7 @@ topLine =  \relative g' {
   d4 b8 b8 ( a8 ) b8 | % 6
   c8 c8 c8 c8 ( d8 )
   c8 | % 7
-  b8 a8 g8 d8 ( g8 ) \stemUp
+  b8 a8 g8 d8 ( g8 )
   fs8 g4. \bar "||"
   g4 a8 | % 9
   b8 ( a8 ) g8 d8 ( g8 )
