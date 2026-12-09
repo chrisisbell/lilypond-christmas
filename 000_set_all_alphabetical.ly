@@ -30,7 +30,7 @@
 \pageBreak
 
 % List of pieces to include, with transpositions as necessary. (Set transposeto to the new key.)
-\include "angels_from_the_realsm_of_glory.ly"
+\include "angels_from_the_realms_of_glory.ly"
 \include "auld_lang_syne.ly"
 \include "away_in_a_manger.ly"
 \include "boars_head_carol.ly"

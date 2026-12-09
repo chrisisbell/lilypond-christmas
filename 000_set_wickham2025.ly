@@ -56,7 +56,7 @@ transposeto = g
 \include "gloucestershire_wassail.ly"
 \include "drive_the_cold_winter_away.ly"
 transposeto = g
-\include "angels_from_the_realsm_of_glory.ly"
+\include "angels_from_the_realms_of_glory.ly"
 transposeto = g
 \include "away_in_a_manger.ly"
 \include "first_noel.ly"
