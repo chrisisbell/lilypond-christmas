@@ -10,7 +10,7 @@ topLine = \relative c'' {
   a8 e' fs d | e4 c | d8 d16 e c8 b | a2 |
   a8 e' fs d | e4 c | d8 d16 e c8 b | a2 |
   c4 b8 a | b4 b8 e | c c b a | b4 r4 |
-  a8_"Intro" e' fs d | e4 c | d8 d16 e c8 b | a2 |
+  a8_"Intro" e' fs d | e4 c | d8 d16 e c8 b | a2 | \bar "|."
 }
 
 Chords = \new ChordNames {
