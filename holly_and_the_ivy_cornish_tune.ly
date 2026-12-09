@@ -27,7 +27,7 @@ topLine =  \relative g' {
   fs8 | \barNumberCheck #10
   g4. d'4 d8 | % 11
   d4 b8 g8 ( a8 ) b8 | % 12
-  a4. ~ a4 d8 | % 13
+  a4. ~ a4 d8_"Intro" | % 13
   d4 b8 b8 ( a8 ) b8 | % 14
   c8 c8 c8 c8 ( d8 )
   c8 | % 15
