@@ -24,6 +24,4 @@ If transposing my more than a fourth, it may be necessary to add a single quote 
 
 E.g.: For a piece in C, the command`transposeto = g'` will transpose it up a fifth to G and `transposeto = f,` will transpose down a fifth to F.
 
-By default, Frescobaldi generates files containing Point and Click information, which is useful whilst writing, but produces a considerably larger output file. For publishing, long click on the LilyPond button and select `Engrave (publish)`. If using LilyPond from the command line, add the option `-dpoint-and-click='#f'`.
-
-
+By default, Frescobaldi generates files containing Point and Click information, which is useful whilst writing, but produces a considerably larger output file. For publishing, long click on the LilyPond button and select `Engrave (publish)`. If using LilyPond from the command line, add the option `-dpoint-and-click='#f'`. E.g. `lilypond -dpoint-and-click='#f' *.ly`
