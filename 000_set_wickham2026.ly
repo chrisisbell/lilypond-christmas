@@ -36,7 +36,6 @@
 \include "sweet_chiming_bells_(while_shepheards_watched).ly"
 \include "holly_and_the_ivy_cornish_tune.ly"
 \include "i_saw_three_ships.ly"
-\include "holly_and_three_ships.ly"
 \include "once_in_royal_davids_city.ly"
 \include "halsway_carol.ly"
 \include "while_shepherds_watched_their_flocks.ly"
